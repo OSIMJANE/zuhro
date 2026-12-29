@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#3A0E24">
+  <meta name="description" content="33 Languages of Love — персональная романтическая открытка для Зухро.">
+  <title>33 Languages of Love — Для тебя, Зухро</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scene" id="scene">
+    <!-- Мягкий винный фон и ненавязчивые светящиеся частицы -->
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient__bloom ambient__bloom--top"></div>
+      <div class="ambient__bloom ambient__bloom--bottom"></div>
+      <div class="ambient__particles">
+        <span class="particle" style="--x: 8%;  --y: 22%; --size: 4px; --delay: 0s;    --duration: 9s;"></span>
+        <span class="particle" style="--x: 86%; --y: 16%; --size: 3px; --delay: 1.4s;  --duration: 11s;"></span>
+        <span class="particle" style="--x: 18%; --y: 68%; --size: 3px; --delay: 2.6s;  --duration: 10s;"></span>
+        <span class="particle" style="--x: 92%; --y: 54%; --size: 5px; --delay: 0.8s;  --duration: 12s;"></span>
+        <span class="particle" style="--x: 12%; --y: 88%; --size: 4px; --delay: 3.2s;  --duration: 8.5s;"></span>
+        <span class="particle" style="--x: 74%; --y: 82%; --size: 3px; --delay: 1.9s;  --duration: 9.5s;"></span>
+        <span class="particle" style="--x: 48%; --y: 10%; --size: 3px; --delay: 2.2s;  --duration: 11.5s;"></span>
+        <span class="particle" style="--x: 62%; --y: 92%; --size: 4px; --delay: 4.1s;  --duration: 10.5s;"></span>
+      </div>
+    </div>
+
+    <div class="app-shell">
+      <!-- =========================================================
+           SCREEN 01 — INTRODUCTION
+           ========================================================= -->
+      <section class="screen screen--intro is-active" id="screen-intro" aria-label="Вступление">
+        <header class="top-bar">
+          <div class="glass-pill top-bar__badge">
+            <span class="top-bar__dot" aria-hidden="true"></span>
+            <span>Для любимой сестры</span>
+          </div>
+        </header>
+
+        <div class="intro-stage">
+          <div class="heart-stage heart-stage--small" aria-hidden="true">
+            <div class="heart-stage__glow"></div>
+            <div class="heart-stage__visual heart-beat">
+              <img class="heart-asset" src="assets/images/heart-pink-anatomical.webp" alt="" width="832" height="1037" decoding="async">
+            </div>
+          </div>
+
+          <article class="glass-card intro-card">
+            <span class="eyebrow">Для тебя</span>
+            <h1 class="display-text intro-card__title">Зухро</h1>
+            <p class="intro-card__subtitle">У меня есть кое-что для тебя...</p>
+            <button type="button" class="primary-btn" id="open-btn">
+              <span>Открыть</span>
+              <span class="primary-btn__heart" aria-hidden="true">❤️</span>
+            </button>
+          </article>
+        </div>
+
+      </section>
+
+      <!-- =========================================================
+           ОБЩАЯ СЦЕНА ДЛЯ SCREEN 02 / 03 / 04
+           ========================================================= -->
+      <div class="experience" id="experience" hidden>
+        <header class="top-bar">
+          <div class="glass-pill top-bar__badge counter-pill" id="counter-pill" aria-live="off">
+            <span class="top-bar__dot" aria-hidden="true"></span>
+            <span id="progress-counter" class="tabular-nums">01 / 34</span>
+          </div>
+          <!-- PHASE 4: кнопка музыки и регулятор громкости подключаются вместе с audio.js -->
+          <button type="button" class="icon-glass" id="music-toggle" aria-label="Включить музыку" aria-pressed="false" disabled hidden>
+            <svg class="icon icon--volume-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/></svg>
+            <svg class="icon icon--volume-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 12A4.5 4.5 0 0 0 14 7.97v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.8 8.8 0 0 0 21 12a9 9 0 0 0-7-8.77v2.06a7 7 0 0 1 5 6.71zM4.27 3 3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06a8.99 8.99 0 0 0 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4 9.91 6.09 12 8.18V4z"/></svg>
+          </button>
+        </header>
+
+        <section class="stage" aria-label="Признание в любви">
+          <!-- Сцена признаний: свет, волны, лепестки и блики (только экран языков) -->
+          <div class="reveal-scene" id="reveal-scene" aria-hidden="true">
+            <div class="reveal-scene__wash"></div>
+            <div class="reveal-scene__halo"></div>
+            <div class="reveal-scene__wave reveal-scene__wave--back"></div>
+            <div class="reveal-scene__wave reveal-scene__wave--front"></div>
+            <div class="reveal-scene__petals">
+              <span class="petal" style="--px: 6%;  --py: 18%; --s: 10px; --d: 15s; --dl: -2s;  --rot: 24deg;"></span>
+              <span class="petal" style="--px: 88%; --py: 12%; --s: 8px;  --d: 18s; --dl: -7s;  --rot: -32deg;"></span>
+              <span class="petal" style="--px: 14%; --py: 62%; --s: 7px;  --d: 13s; --dl: -5s;  --rot: 48deg;"></span>
+              <span class="petal" style="--px: 92%; --py: 58%; --s: 11px; --d: 16s; --dl: -11s; --rot: -18deg;"></span>
+              <span class="petal" style="--px: 28%; --py: 86%; --s: 9px;  --d: 17s; --dl: -4s;  --rot: 66deg;"></span>
+              <span class="petal" style="--px: 74%; --py: 82%; --s: 7px;  --d: 14s; --dl: -9s;  --rot: -54deg;"></span>
+              <span class="petal" style="--px: 50%; --py: 8%;  --s: 6px;  --d: 19s; --dl: -13s; --rot: 12deg;"></span>
+            </div>
+            <div class="reveal-scene__glints">
+              <span class="glint" style="--gx: 16%; --gy: 26%; --d: 7s;  --dl: -1s;"></span>
+              <span class="glint" style="--gx: 82%; --gy: 32%; --d: 9s;  --dl: -4s;"></span>
+              <span class="glint" style="--gx: 24%; --gy: 74%; --d: 8s;  --dl: -6s;"></span>
+              <span class="glint" style="--gx: 78%; --gy: 70%; --d: 10s; --dl: -3s;"></span>
+              <span class="glint" style="--gx: 48%; --gy: 14%; --d: 11s; --dl: -8s;"></span>
+            </div>
+          </div>
+
+          <div class="heart-stage heart-stage--large" id="heart-stage">
+            <div class="heart-stage__glow"></div>
+            <div class="heart-stage__visual heart-beat" id="heart-visual">
+              <img class="heart-asset" src="assets/images/heart-pink-anatomical.webp" alt="Розовое анатомическое сердце с лепестками" width="832" height="1037" decoding="async">
+            </div>
+            <div class="heart-stage__particles" id="heart-particles" aria-hidden="true"></div>
+          </div>
+
+          <!-- SCREEN 02 — MAIN HEART -->
+          <article class="glass-card screen-panel" id="screen-main" aria-label="Главное признание">
+            <span class="eyebrow">Для тебя</span>
+            <h1 class="display-text screen-panel__title">Я люблю тебя, Зухро <span class="inline-heart" aria-hidden="true">❤️</span></h1>
+          </article>
+
+          <!-- SCREEN 03 — 33 LANGUAGES -->
+          <article class="glass-card screen-panel card--language" id="screen-languages" aria-live="polite" aria-label="Признание на языке мира">
+            <span class="eyebrow" id="lang-name">Русский</span>
+            <h1 class="display-text card--language__phrase" id="lang-phrase" lang="ru" dir="ltr">Я люблю тебя</h1>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-track__fill" id="progress-fill"></div>
+            </div>
+          </article>
+
+          <!-- SCREEN 04 — FINAL LOVE -->
+          <article class="glass-card screen-panel card--final" id="screen-final" aria-label="Финальное признание">
+            <span class="eyebrow">Навсегда</span>
+            <h1 class="display-text card--final__title">Зухро, я люблю тебя! <span class="inline-heart" aria-hidden="true">❤️</span></h1>
+            <p class="card--final__subtitle">Одно сердце. Одно признание. Для тебя.</p>
+            <button type="button" class="primary-btn primary-btn--replay" id="replay-btn">Посмотреть ещё раз</button>
+          </article>
+        </section>
+
+        <footer class="dock-area">
+          <!-- PHASE 3: логика кнопок подключается вместе с языковым движком -->
+          <nav class="glass-dock" id="controls-dock" aria-label="Управление признаниями">
+            <button type="button" class="dock-btn" id="prev-btn" aria-label="Предыдущий язык" disabled>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+            </button>
+            <button type="button" class="dock-btn dock-btn--primary" id="pause-btn" aria-label="Пауза" aria-pressed="false" disabled>
+              <svg class="icon icon--pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+              <svg class="icon icon--play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <button type="button" class="dock-btn" id="next-btn" aria-label="Следующий язык" disabled>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+            </button>
+          </nav>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/languages.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/audio.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
